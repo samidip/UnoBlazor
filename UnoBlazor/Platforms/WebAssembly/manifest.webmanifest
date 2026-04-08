@@ -1,0 +1,10 @@
+{
+  "background_color": "#ffffff",
+  "description": "UnoBlazor",
+  "display": "standalone",
+  "name": "UnoBlazor",
+  "short_name": "UnoBlazor",
+  "start_url": "/index.html",
+  "theme_color": "#ffffff",
+  "scope": "/"
+}
